@@ -1,0 +1,12 @@
+version: v1
+plugins:
+  - plugin: buf.build/bufbuild/es:v1.10.0
+    out: gen
+    opt:
+      - target=ts
+      - import_extension=ts
+  - plugin: buf.build/connectrpc/es:v1.4.0
+    out: gen
+    opt:
+      - target=ts
+      - import_extension=ts

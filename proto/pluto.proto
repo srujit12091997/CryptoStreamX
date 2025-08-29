@@ -1,0 +1,16 @@
+syntax = "proto3";
+package pluto;
+
+service PriceStream {
+  rpc StreamPrices (StreamRequest) returns (stream PriceUpdate);
+}
+
+message StreamRequest {
+  string ticker = 1;
+}
+
+message PriceUpdate {
+  string ticker = 1;
+  string price = 2;
+  int64 timestamp = 3;
+}

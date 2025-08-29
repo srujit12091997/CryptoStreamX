@@ -1,0 +1,20 @@
+{
+  "name": "pluto-asmt",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "packageManager": "pnpm@10.15.0",
+  "devDependencies": {
+    "@bufbuild/protoc-gen-es": "^2.7.0",
+    "@connectrpc/protoc-gen-connect-es": "^1.6.1",
+    "buf": "^0.1.1"
+  },
+  "dependencies": {
+    "@bufbuild/protobuf": "^1.10.0",
+    "@connectrpc/connect": "^1.6.1",
+    "@connectrpc/connect-node": "^1.6.1"
+  }
+}
